@@ -1,0 +1,42 @@
+{
+  "$schema": "https://dev.tenant365.cloud/schema/script-runner/manifest.json",
+  "name": "http",
+  "description": "HTTP Client",
+  "version": "0.1.0",
+  "author": "Tenant365",
+  "license": "MIT",
+  "params": {
+    "url": {
+      "label": "Target URL",
+      "default": "https://httpbin.org/get"
+    },
+    "timeout": {
+      "label": "Timeout (seconds)",
+      "default": "5"
+    }
+  },
+  "output": [
+    {
+      "key": "status",
+      "label": "HTTP status"
+    },
+    {
+      "key": "url",
+      "label": "Request URL"
+    },
+    {
+      "key": "timeout",
+      "label": "Timeout (s)"
+    },
+    {
+      "key": "body_preview",
+      "label": "Body preview"
+    },
+    {
+      "key": "error",
+      "label": "Error"
+    }
+  ],
+  "keywords": ["http", "client", "script", "runner"],
+  "repository": "https://github.com/tenant365/t365-script-runner-http.git"
+}
